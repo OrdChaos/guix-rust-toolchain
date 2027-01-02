@@ -50,8 +50,8 @@
   "snapshots/6b1635c256e8a413018862674ad7ec1ef0dfdbd8e19202146327ac286cedc764.toml"
   "6b1635c256e8a413018862674ad7ec1ef0dfdbd8e19202146327ac286cedc764")
  ("nightly"
-  "snapshots/7918879eb2db730619c9021d1fe1d78b5dcbcb0ce77eea4475ae8c360b083c71.toml"
-  "7918879eb2db730619c9021d1fe1d78b5dcbcb0ce77eea4475ae8c360b083c71")
+  "snapshots/27afeeadbe940b8fa548862f7dfe3efdf4ea0b668af10eab6decc86ee872761d.toml"
+  "27afeeadbe940b8fa548862f7dfe3efdf4ea0b668af10eab6decc86ee872761d")
  ("nightly-2026-01-01"
   "snapshots/29308f8a660380fdde9fa819cc295221ecc9ef9c2e1519e18636bddcab15c40d.toml"
   "29308f8a660380fdde9fa819cc295221ecc9ef9c2e1519e18636bddcab15c40d")
@@ -1135,6 +1135,9 @@
  ("nightly-2027-01-01"
   "snapshots/7918879eb2db730619c9021d1fe1d78b5dcbcb0ce77eea4475ae8c360b083c71.toml"
   "7918879eb2db730619c9021d1fe1d78b5dcbcb0ce77eea4475ae8c360b083c71")
+ ("nightly-2027-01-02"
+  "snapshots/27afeeadbe940b8fa548862f7dfe3efdf4ea0b668af10eab6decc86ee872761d.toml"
+  "27afeeadbe940b8fa548862f7dfe3efdf4ea0b668af10eab6decc86ee872761d")
  ("stable"
   "snapshots/b750ac42a1da37e4f7cb272b27926dccfd7832a5c502ec5706a4bb9c6e1f441f.toml"
   "b750ac42a1da37e4f7cb272b27926dccfd7832a5c502ec5706a4bb9c6e1f441f"))
